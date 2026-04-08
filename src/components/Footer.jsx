@@ -40,8 +40,9 @@ function Footer() {
         </div>
       </div>
 
-      <div className="section-container mt-8 border-t border-brand-dark/10 pt-5 text-sm text-brand-dark/70">
-        <p>2022 All rights reserved.</p>
+      <div className="section-container mt-8 flex flex-col gap-2 border-t border-brand-dark/10 pt-5 text-sm text-brand-dark/70 sm:flex-row sm:items-center sm:justify-between">
+        <p>SME Advice &copy; 2026 All rights reserved.</p>
+        <p className="text-brand-dark/80">Developed by spide.dev</p>
       </div>
     </footer>
   )
